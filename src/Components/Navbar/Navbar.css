@@ -10,6 +10,7 @@
 
 .navbar{
     width: 100%;
+    max-width: 100%;
     top: 0;
     z-index: 1;
     background-color: white;
@@ -119,15 +120,30 @@
 /* RESPONSIVE RULES */
 @media (max-width: 768px) {
 
+  .navbar{
+    padding-left: 2rem;
+  }
+
+  .logo{
+    margin-right: 13rem;
+  }
+
+  
+  .nav-container{
+    display: flex;
+  }
+  
+.legs-img img{
+  display: none;
+}
+
   /* hide desktop nav links */
   .nav-links {
     display: none;
   }
 
-  /* show the icon */
   .icon {
-    display: block;
-    margin-left: auto;
+    display: flex;
     font-size: 0.875rem;
   }
 

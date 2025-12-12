@@ -11,7 +11,10 @@
 
 .header{
     background-color: var(--light-grey);
-    height: 90vh;
+    height: 80vh;
+    
+    width: 100%;
+    max-width: 100%;
 }
 
 .hero{
@@ -64,27 +67,46 @@
     border: none;
 }
 
-.hero-main .underline-btn {
-  background: transparent;
-  border: none;
-  font-size: 1.125rem;
-  font-family: var(--Poppins);
-  color: var(--black);
-  cursor: pointer;
-  position: relative;
-  padding-bottom: 5px;
+
+@media screen and (max-width: 800px) {
+
+    .side{
+        display: none;
+    }
+    .hero{
+        position: relative;
+        display: flex;
+        gap: 2rem;
+        padding: 0;
+        align-items: center;
+        text-align: center;
 }
 
-.hero-main .underline-btn::after {
-  content: "";
-  position: absolute;
-  left: 0; 
-  bottom: 9px;
-  width: 100%;
-  height: 9px;
-  background: var(--pink);
-  z-index: 1;
-  opacity: .7;
+.header{
+    background-color: var(--light-grey);
+    height: 50vh;
 }
 
+    .hero-main{
+        display: flex;
+        flex-direction: column;
+        margin-top: 5rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-main h1{
+        font-size: 20px;
+}
+
+    .hero-main p{
+    width: 90%;
+}
+
+
+
+
+
+
+  }
 

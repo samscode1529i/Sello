@@ -17,7 +17,7 @@ const Header = () => {
           <h1>SALE OFF! UP TO 70%</h1>
           <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</p>
           <button className='underline-btn'>
-            SHOP NOW 
+            SHOP NOW
           </button>
 
         </div>

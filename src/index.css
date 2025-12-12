@@ -6,3 +6,29 @@
   box-sizing: border-box;
   font-family: Poppins, sans-serif;
 }
+
+
+
+
+.underline-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.125rem;
+  font-family: var(--Poppins);
+  color: var(--black);
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.underline-btn::after {
+  content: "";
+  position: absolute;
+  left: 0; 
+  bottom: 9px;
+  width: 100%;
+  height: 9px;
+  background: var(--pink);
+  z-index: 1;
+  opacity: .7;
+}

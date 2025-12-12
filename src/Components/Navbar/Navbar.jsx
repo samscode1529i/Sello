@@ -6,7 +6,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBars, faTimes } from "@fortawesome/free-solid-svg-icons"
 import legs from '../../assets/images/slider3-element1-1.png'
 const Navbar = () => {
-  
+
     const [open, setOpen] = useState(false)
   return (
     <>
