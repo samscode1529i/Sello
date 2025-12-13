@@ -2,6 +2,7 @@
   "name": "sello",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://samscode1529i.github.io/Sello",
   "type": "module",
   "scripts": {
     "dev": "vite",
