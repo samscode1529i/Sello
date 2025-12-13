@@ -3,6 +3,7 @@ import './Components/Navbar/Navbar'
 import Navbar from './Components/Navbar/Navbar'
 import Header from './Components/Header/Header'
 import Body from './Components/Body/Body'
+import Footer from './Components/Footer/Footer'
 
 const App = () => {
   return (
@@ -10,6 +11,7 @@ const App = () => {
       <Navbar/>
       <Header/>
       <Body/>
+      <Footer/>
       
     </div>
   )

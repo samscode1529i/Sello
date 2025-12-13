@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+    --light-grey: #EFEFEF;
+    --grey-dark: #bcbbbb;
+    --pink: #FFE9E5;
+    --black: #222222;
+    --Poppins: Poppins, sans-serif;
+}
+
+.footer{
+    display: flex;
+    padding: 3rem 9rem;
+    background-color: var(--light-grey);
+    margin-top: 8rem;
+    align-items: center;
+    gap: 4rem;
+}
+
+.footer .footer-item{
+    display: flex;
+    flex-direction: column;
+    width: 12.5rem;
+    gap: .8rem;
+}
+
+.footer .footer-item h4{
+    font-weight: 300;
+}
+.footer .footer-item a{
+    font-size: .8rem;
+    font-weight: 200;
+}
+
+.footer .footer-item img{
+    width: 6.25rem;
+    flex-wrap: wrap;
+}
+
+
+.footer a{
+    text-decoration: none;
+    color: var(--black);
+}
+
+.footer-under{
+    padding: 2rem;
+    display: flex;
+    color: var(--grey-dark);
+    font-weight: 200;
+    justify-content: center;
+}
+
+/* =========================
+   FOOTER RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 3rem 4rem;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .footer .footer-item {
+    width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    padding: 3rem 2rem;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .footer .footer-item {
+    width: 100%;
+    align-items: center;
+  }
+
+  .footer .footer-item img {
+    margin-bottom: 0.5rem;
+  }
+
+  .icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .footer-under {
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .footer .footer-item a {
+    font-size: 0.75rem;
+  }
+
+  .footer-under {
+    font-size: 0.7rem;
+  }
+}
+
+
+
+
