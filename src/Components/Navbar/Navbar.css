@@ -156,9 +156,13 @@
   .mobile-menu{
     align-items: center;
     margin-top: 5rem;
+    width: 100vw;
+    height: 100vh;
   }
 
   .mobile-menu li{
     margin-top: 1rem;
+    padding-left: 0;
+    padding-right: 55px;
   }
 }
